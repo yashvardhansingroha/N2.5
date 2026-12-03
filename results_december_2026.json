@@ -1,0 +1,2597 @@
+{
+  "analyses": {
+    "CAMS modeled:PM2.5": {
+      "source": "CAMS modeled",
+      "pollutant": "PM2.5",
+      "threshold_ug_m3": 60.0,
+      "date_start": "2021-12-02",
+      "date_end": "2026-12-01",
+      "calendar_days": 1826,
+      "valid_days": 1580,
+      "production_training_rows": 1579,
+      "final_train_rows": 1399,
+      "final_test_start": "2026-06-05",
+      "final_scored_days": 180,
+      "development_windows": 12,
+      "development_median_mae": {
+        "Climatology": 24.648159491074168,
+        "Persistence": 15.0971875,
+        "Random Forest": 15.590020684996588,
+        "Ridge": 14.214720356161795,
+        "Seven-day mean": 17.551403769841272
+      },
+      "development_results": [
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 8.0363194444,
+          "Recall": 0.0,
+          "Exceedance rate": 0.0666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 10.0436210317,
+          "Recall": 0.0,
+          "Exceedance rate": 0.0666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 14.8526125534,
+          "Recall": 0.25,
+          "Exceedance rate": 0.0666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 12.7133221305,
+          "Recall": 0.75,
+          "Exceedance rate": 0.0666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 7.7722919923,
+          "Recall": 0.75,
+          "Exceedance rate": 0.0666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 15.2499305556,
+          "Recall": 0.9591836735,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 18.9017063492,
+          "Recall": 0.9183673469,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 27.2845495882,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 13.5933341408,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 17.091374737,
+          "Recall": 0.9795918367,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 20.229375,
+          "Recall": 0.9433962264,
+          "Exceedance rate": 0.8833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 27.5303968254,
+          "Recall": 0.9433962264,
+          "Exceedance rate": 0.8833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 26.8397529899,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 14.8361065716,
+          "Recall": 0.9811320755,
+          "Exceedance rate": 0.8833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 17.849776406,
+          "Recall": 0.9811320755,
+          "Exceedance rate": 0.8833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 5.8246527778,
+          "Recall": 0.625,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 7.8631448413,
+          "Recall": 0.0,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 12.25610348,
+          "Recall": 0.25,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 8.9179819392,
+          "Recall": 0.125,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 7.3304831106,
+          "Recall": 0.125,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 9.3536805556,
+          "Recall": 0.7,
+          "Exceedance rate": 0.1666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 12.5576587302,
+          "Recall": 0.1,
+          "Exceedance rate": 0.1666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 14.6229647186,
+          "Recall": 0.0,
+          "Exceedance rate": 0.1666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 11.2246466612,
+          "Recall": 1.0,
+          "Exceedance rate": 0.1666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 8.0865413598,
+          "Recall": 0.8,
+          "Exceedance rate": 0.1666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 20.1307638889,
+          "Recall": 0.8979591837,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 27.8787698413,
+          "Recall": 0.9591836735,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 28.6392292896,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 17.2469841176,
+          "Recall": 0.9795918367,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 16.0115604173,
+          "Recall": 0.9795918367,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 27.5029861111,
+          "Recall": 0.9411764706,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 33.7435119048,
+          "Recall": 1.0,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 29.9503483102,
+          "Recall": 1.0,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 22.019221372,
+          "Recall": 1.0,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 18.7226614421,
+          "Recall": 0.9803921569,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 12.0495138889,
+          "Recall": 0.8571428571,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 14.1325595238,
+          "Recall": 0.9591836735,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 22.4565659923,
+          "Recall": 0.1428571429,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 13.2458061617,
+          "Recall": 0.8979591837,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 15.1684809527,
+          "Recall": 0.8775510204,
+          "Exceedance rate": 0.8166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 9.3909722222,
+          "Recall": 0.75,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 11.0932142857,
+          "Recall": 0.625,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 12.5910154263,
+          "Recall": 0.0,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 8.933579222,
+          "Recall": 0.75,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 8.8871367025,
+          "Recall": 0.75,
+          "Exceedance rate": 0.1333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 19.4039583333,
+          "Recall": 0.9454545455,
+          "Exceedance rate": 0.9166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 29.5635218254,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 27.9395690636,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 15.5323649529,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 16.7715999221,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 24.3122222222,
+          "Recall": 0.9259259259,
+          "Exceedance rate": 0.9,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 30.5652876984,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 29.1688108532,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 18.2547810597,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 18.7927291423,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 14.9444444444,
+          "Recall": 0.7619047619,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 16.2011011905,
+          "Recall": 0.9523809524,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 16.1836875283,
+          "Recall": 0.380952381,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 16.7268731368,
+          "Recall": 0.7380952381,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 13.4241197097,
+          "Recall": 0.9047619048,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        }
+      ],
+      "selected_method": "Persistence",
+      "final_test_metrics": {
+        "Persistence": {
+          "n": 180,
+          "mae": 17.452245370370367,
+          "rmse": 23.677301643907274,
+          "r2": 0.6035231025811603,
+          "exceedance_rate": 0.6666666666666666,
+          "recall": 0.8916666666666667,
+          "precision": 0.8916666666666667,
+          "false_positive_rate": 0.21666666666666667
+        },
+        "Seven-day mean": {
+          "n": 180,
+          "mae": 24.512089947089944,
+          "rmse": 32.15280841767933,
+          "r2": 0.268875566705984,
+          "exceedance_rate": 0.6666666666666666,
+          "recall": 0.85,
+          "precision": 0.7727272727272727,
+          "false_positive_rate": 0.5
+        },
+        "Climatology": {
+          "n": 180,
+          "mae": 28.310639924875634,
+          "rmse": 38.33574686928218,
+          "r2": -0.03934882558209507,
+          "exceedance_rate": 0.6666666666666666,
+          "recall": 0.475,
+          "precision": 0.890625,
+          "false_positive_rate": 0.11666666666666667
+        },
+        "Ridge": {
+          "n": 180,
+          "mae": 16.19558451007569,
+          "rmse": 22.178119161928482,
+          "r2": 0.6521412777720097,
+          "exceedance_rate": 0.6666666666666666,
+          "recall": 0.9166666666666666,
+          "precision": 0.9016393442622951,
+          "false_positive_rate": 0.2
+        },
+        "Random Forest": {
+          "n": 180,
+          "mae": 15.93582380584115,
+          "rmse": 22.010759538902633,
+          "r2": 0.6573714638765368,
+          "exceedance_rate": 0.6666666666666666,
+          "recall": 0.9166666666666666,
+          "precision": 0.9016393442622951,
+          "false_positive_rate": 0.2
+        }
+      },
+      "weather_test_note": "Open-Meteo stitched historical-forecast weather; near-term archived runs, not a fixed one-day-ahead issue-time forecast",
+      "forecast_dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "forecast": [
+        {
+          "date": "2026-12-03",
+          "effective_lead": 2,
+          "prediction_ug_m3": 171.7875,
+          "lower_80_ug_m3": 113.56125,
+          "upper_80_ug_m3": 203.1325,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-04",
+          "effective_lead": 3,
+          "prediction_ug_m3": 171.7875,
+          "lower_80_ug_m3": 113.56125,
+          "upper_80_ug_m3": 204.08124999999998,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-05",
+          "effective_lead": 4,
+          "prediction_ug_m3": 171.7875,
+          "lower_80_ug_m3": 113.56125,
+          "upper_80_ug_m3": 214.85583333333332,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-06",
+          "effective_lead": 5,
+          "prediction_ug_m3": 171.7875,
+          "lower_80_ug_m3": 113.56125,
+          "upper_80_ug_m3": 214.85583333333332,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-07",
+          "effective_lead": 6,
+          "prediction_ug_m3": 171.7875,
+          "lower_80_ug_m3": 113.10583333333334,
+          "upper_80_ug_m3": 222.48,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-08",
+          "effective_lead": 7,
+          "prediction_ug_m3": 171.7875,
+          "lower_80_ug_m3": 102.68166666666669,
+          "upper_80_ug_m3": 254.30749999999995,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-09",
+          "effective_lead": 8,
+          "prediction_ug_m3": 171.7875,
+          "lower_80_ug_m3": 102.68166666666669,
+          "upper_80_ug_m3": 254.30749999999995,
+          "exceeds_threshold": true
+        }
+      ],
+      "source_audit": null
+    },
+    "R.K. Puram station:PM10": {
+      "source": "R.K. Puram station",
+      "pollutant": "PM10",
+      "threshold_ug_m3": 100.0,
+      "date_start": "2021-11-29",
+      "date_end": "2026-11-28",
+      "calendar_days": 1826,
+      "valid_days": 1590,
+      "production_training_rows": 1510,
+      "final_train_rows": 1381,
+      "final_test_start": "2026-06-02",
+      "final_scored_days": 129,
+      "development_windows": 11,
+      "development_median_mae": {
+        "Climatology": 66.1527554174189,
+        "Persistence": 51.163290421165826,
+        "Random Forest": 43.14672707797162,
+        "Ridge": 48.373740115380514,
+        "Seven-day mean": 66.41293230143586
+      },
+      "development_results": [
+        {
+          "Year": "2022-23",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 60.498233071,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 66.4129323014,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 66.1527554174,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 49.2687700162,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 44.7239101427,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 39.6704381727,
+          "Recall": 0.9183673469,
+          "Exceedance rate": 0.8596491228,
+          "Scored days": 57
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 46.7041059018,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8596491228,
+          "Scored days": 57
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 99.8944176329,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8596491228,
+          "Scored days": 57
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 36.7543846798,
+          "Recall": 0.9591836735,
+          "Exceedance rate": 0.8596491228,
+          "Scored days": 57
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 36.0934995053,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8596491228,
+          "Scored days": 57
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 17.9249637681,
+          "Recall": 0.9189189189,
+          "Exceedance rate": 0.74,
+          "Scored days": 50
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 30.3358711001,
+          "Recall": 0.8648648649,
+          "Exceedance rate": 0.74,
+          "Scored days": 50
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 55.6740132385,
+          "Recall": 0.2432432432,
+          "Exceedance rate": 0.74,
+          "Scored days": 50
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 17.6309474379,
+          "Recall": 1.0,
+          "Exceedance rate": 0.74,
+          "Scored days": 50
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 17.8528178662,
+          "Recall": 0.9459459459,
+          "Exceedance rate": 0.74,
+          "Scored days": 50
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 51.1632904212,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 51
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 70.01408807,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 51
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 97.8331879907,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 51
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 51.5929801329,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 51
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 74.3606343895,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 51
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 66.0946323713,
+          "Recall": 0.9824561404,
+          "Exceedance rate": 0.9827586207,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 77.2148612301,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9827586207,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 88.3549286486,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9827586207,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 53.4677239424,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9827586207,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 50.2552174588,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9827586207,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 36.966034932,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 39.9907336662,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 44.6255953863,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 31.8049480751,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 30.8438943426,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 19.8282624572,
+          "Recall": 0.75,
+          "Exceedance rate": 0.3571428571,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 27.1446482614,
+          "Recall": 0.75,
+          "Exceedance rate": 0.3571428571,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 34.5038736328,
+          "Recall": 1.0,
+          "Exceedance rate": 0.3571428571,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 20.0879709394,
+          "Recall": 0.9,
+          "Exceedance rate": 0.3571428571,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 15.6221634176,
+          "Recall": 0.9,
+          "Exceedance rate": 0.3571428571,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 65.8846648307,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 74.4579463172,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 75.0799466875,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 63.4429985228,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 65.3446534739,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 19.7779169183,
+          "Recall": 0.75,
+          "Exceedance rate": 0.4166666667,
+          "Scored days": 48
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 21.8216379446,
+          "Recall": 0.65,
+          "Exceedance rate": 0.4166666667,
+          "Scored days": 48
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 30.4181922459,
+          "Recall": 0.85,
+          "Exceedance rate": 0.4166666667,
+          "Scored days": 48
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 23.9049088815,
+          "Recall": 0.95,
+          "Exceedance rate": 0.4166666667,
+          "Scored days": 48
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 17.0043387342,
+          "Recall": 0.95,
+          "Exceedance rate": 0.4166666667,
+          "Scored days": 48
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 75.836769592,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 78.4431545597,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 60.8148258806,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 60.2304812708,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 53.4087331805,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 56.4584457686,
+          "Recall": 0.9347826087,
+          "Exceedance rate": 0.92,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 71.0259115132,
+          "Recall": 0.9782608696,
+          "Exceedance rate": 0.92,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 70.9079743097,
+          "Recall": 1.0,
+          "Exceedance rate": 0.92,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 48.3737401154,
+          "Recall": 1.0,
+          "Exceedance rate": 0.92,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 43.146727078,
+          "Recall": 1.0,
+          "Exceedance rate": 0.92,
+          "Scored days": 50
+        }
+      ],
+      "selected_method": "Random Forest",
+      "final_test_metrics": {
+        "Persistence": {
+          "n": 129,
+          "mae": 35.803136877267114,
+          "rmse": 48.92967167079824,
+          "r2": 0.6047655398186644,
+          "exceedance_rate": 0.7131782945736435,
+          "recall": 0.8804347826086957,
+          "precision": 0.8804347826086957,
+          "false_positive_rate": 0.2972972972972973
+        },
+        "Seven-day mean": {
+          "n": 129,
+          "mae": 48.32212480524458,
+          "rmse": 64.60533271181295,
+          "r2": 0.31095603221149104,
+          "exceedance_rate": 0.7131782945736435,
+          "recall": 0.8695652173913043,
+          "precision": 0.7920792079207921,
+          "false_positive_rate": 0.5675675675675675
+        },
+        "Climatology": {
+          "n": 129,
+          "mae": 63.72722205901385,
+          "rmse": 88.40857439897968,
+          "r2": -0.2903245946985138,
+          "exceedance_rate": 0.7131782945736435,
+          "recall": 0.8043478260869565,
+          "precision": 0.8505747126436781,
+          "false_positive_rate": 0.35135135135135137
+        },
+        "Ridge": {
+          "n": 129,
+          "mae": 34.64242230198019,
+          "rmse": 45.459117407901836,
+          "r2": 0.6588446396344647,
+          "exceedance_rate": 0.7131782945736435,
+          "recall": 0.9782608695652174,
+          "precision": 0.8490566037735849,
+          "false_positive_rate": 0.43243243243243246
+        },
+        "Random Forest": {
+          "n": 129,
+          "mae": 31.712517976048684,
+          "rmse": 44.32123728812355,
+          "r2": 0.6757097049275185,
+          "exceedance_rate": 0.7131782945736435,
+          "recall": 0.9130434782608695,
+          "precision": 0.8936170212765957,
+          "false_positive_rate": 0.2702702702702703
+        }
+      },
+      "weather_test_note": "Open-Meteo stitched historical-forecast weather; near-term archived runs, not a fixed one-day-ahead issue-time forecast",
+      "forecast_dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "forecast": [
+        {
+          "date": "2026-12-03",
+          "effective_lead": 5,
+          "prediction_ug_m3": 347.6337441563737,
+          "lower_80_ug_m3": 287.3562459912182,
+          "upper_80_ug_m3": 445.9685443009408,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-04",
+          "effective_lead": 6,
+          "prediction_ug_m3": 355.65123563881355,
+          "lower_80_ug_m3": 293.2781955053768,
+          "upper_80_ug_m3": 453.9860357833806,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-05",
+          "effective_lead": 7,
+          "prediction_ug_m3": 354.1934529799969,
+          "lower_80_ug_m3": 286.20409610603787,
+          "upper_80_ug_m3": 452.52825312456395,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-06",
+          "effective_lead": 8,
+          "prediction_ug_m3": 348.9038215888261,
+          "lower_80_ug_m3": 277.7740994323608,
+          "upper_80_ug_m3": 447.23862173339313,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-07",
+          "effective_lead": 9,
+          "prediction_ug_m3": 350.90755391428917,
+          "lower_80_ug_m3": 273.12625338808897,
+          "upper_80_ug_m3": 449.2423540588562,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-08",
+          "effective_lead": 10,
+          "prediction_ug_m3": 362.7601887152887,
+          "lower_80_ug_m3": 278.2194963159315,
+          "upper_80_ug_m3": 461.09498885985573,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-09",
+          "effective_lead": 11,
+          "prediction_ug_m3": 374.5400955750574,
+          "lower_80_ug_m3": 276.32831555836685,
+          "upper_80_ug_m3": 472.8748957196245,
+          "exceeds_threshold": true
+        }
+      ],
+      "source_audit": {
+        "station": "R K Puram, Delhi - DPCC",
+        "matched_hours": 6167,
+        "overlap_start": "2025-02-19",
+        "overlap_end": "2025-09-01",
+        "expected_units": "micrograms per cubic metre (ug/m3)",
+        "unit_note": "XKDR and OpenAQ both identify particulate concentration in ug/m3. The OpenAQ archive's raw unit text contains replacement characters, so strict byte-for-byte unit comparison is unavailable.",
+        "pollutants": {
+          "pm25": {
+            "matched_hours": 3099,
+            "xkdr_only_hours": 326,
+            "openaq_only_hours": 1098,
+            "within_1_ug_m3": 0.9887060342045821,
+            "median_signed_difference": 0.0,
+            "passed": true
+          },
+          "pm10": {
+            "matched_hours": 3068,
+            "xkdr_only_hours": 327,
+            "openaq_only_hours": 1088,
+            "within_1_ug_m3": 0.9771838331160365,
+            "median_signed_difference": 0.0,
+            "passed": true
+          }
+        },
+        "passed": true
+      }
+    },
+    "R.K. Puram station:PM2.5": {
+      "source": "R.K. Puram station",
+      "pollutant": "PM2.5",
+      "threshold_ug_m3": 60.0,
+      "date_start": "2021-11-29",
+      "date_end": "2026-11-28",
+      "calendar_days": 1826,
+      "valid_days": 1607,
+      "production_training_rows": 1536,
+      "final_train_rows": 1409,
+      "final_test_start": "2026-06-02",
+      "final_scored_days": 127,
+      "development_windows": 10,
+      "development_median_mae": {
+        "Climatology": 27.12728616879566,
+        "Persistence": 21.21943806742462,
+        "Random Forest": 20.945053586791627,
+        "Ridge": 20.026137368164076,
+        "Seven-day mean": 21.9212090268448
+      },
+      "development_results": [
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 21.5635884662,
+          "Recall": 0.9019607843,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 21.6304856798,
+          "Recall": 1.0,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 28.5255261899,
+          "Recall": 1.0,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 22.8242241673,
+          "Recall": 0.9803921569,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2022-23",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 21.6570416113,
+          "Recall": 1.0,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 9.5104676544,
+          "Recall": 0.8571428571,
+          "Exceedance rate": 0.5185185185,
+          "Scored days": 54
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 13.3512083564,
+          "Recall": 0.7857142857,
+          "Exceedance rate": 0.5185185185,
+          "Scored days": 54
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 21.0304609237,
+          "Recall": 0.2142857143,
+          "Exceedance rate": 0.5185185185,
+          "Scored days": 54
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 11.3064254216,
+          "Recall": 0.9285714286,
+          "Exceedance rate": 0.5185185185,
+          "Scored days": 54
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 9.4931648845,
+          "Recall": 0.9285714286,
+          "Exceedance rate": 0.5185185185,
+          "Scored days": 54
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 41.5735606749,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 52
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 57.2128198392,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 52
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 69.1185405784,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 52
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 41.5653496479,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 52
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 55.5863278951,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 52
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 49.8366597951,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 61.9962003982,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 62.2959344207,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 44.2121367957,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 41.5825034736,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 20.8752876687,
+          "Recall": 0.9019607843,
+          "Exceedance rate": 0.8793103448,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 22.2119323739,
+          "Recall": 0.9607843137,
+          "Exceedance rate": 0.8793103448,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 25.7290461477,
+          "Recall": 1.0,
+          "Exceedance rate": 0.8793103448,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 17.228050569,
+          "Recall": 0.9019607843,
+          "Exceedance rate": 0.8793103448,
+          "Scored days": 58
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 20.2330655623,
+          "Recall": 0.9803921569,
+          "Exceedance rate": 0.8793103448,
+          "Scored days": 58
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 10.917506382,
+          "Recall": 0.6875,
+          "Exceedance rate": 0.2857142857,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 12.9492634356,
+          "Recall": 0.375,
+          "Exceedance rate": 0.2857142857,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 14.0971499944,
+          "Recall": 0.625,
+          "Exceedance rate": 0.2857142857,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 13.2584679821,
+          "Recall": 0.75,
+          "Exceedance rate": 0.2857142857,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 9.9787485244,
+          "Recall": 0.8125,
+          "Exceedance rate": 0.2857142857,
+          "Scored days": 56
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 42.382663915,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 55.3892527605,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 60.7594662861,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 43.6808172181,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 52.8046546492,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 53
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 11.4344008757,
+          "Recall": 0.2857142857,
+          "Exceedance rate": 0.1296296296,
+          "Scored days": 54
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 11.1515435516,
+          "Recall": 0.2857142857,
+          "Exceedance rate": 0.1296296296,
+          "Scored days": 54
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 13.5018095024,
+          "Recall": 0.4285714286,
+          "Exceedance rate": 0.1296296296,
+          "Scored days": 54
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 13.4607915207,
+          "Recall": 0.8571428571,
+          "Exceedance rate": 0.1296296296,
+          "Scored days": 54
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 10.8151417036,
+          "Recall": 0.4285714286,
+          "Exceedance rate": 0.1296296296,
+          "Scored days": 54
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 61.2265301641,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 63.1598976568,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 55.0200119383,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 55.1159190774,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 47.5045216102,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 56
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 16.2281826024,
+          "Recall": 0.7741935484,
+          "Exceedance rate": 0.62,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 18.1741221398,
+          "Recall": 0.8064516129,
+          "Exceedance rate": 0.62,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 25.0368302542,
+          "Recall": 1.0,
+          "Exceedance rate": 0.62,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 16.1778704779,
+          "Recall": 0.9032258065,
+          "Exceedance rate": 0.62,
+          "Scored days": 50
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 15.2954567976,
+          "Recall": 0.935483871,
+          "Exceedance rate": 0.62,
+          "Scored days": 50
+        }
+      ],
+      "selected_method": "Persistence",
+      "final_test_metrics": {
+        "Persistence": {
+          "n": 127,
+          "mae": 15.793414702823318,
+          "rmse": 23.55889327253414,
+          "r2": 0.8398969118523457,
+          "exceedance_rate": 0.4251968503937008,
+          "recall": 0.8333333333333334,
+          "precision": 0.8653846153846154,
+          "false_positive_rate": 0.0958904109589041
+        },
+        "Seven-day mean": {
+          "n": 127,
+          "mae": 18.025486392434143,
+          "rmse": 25.931997774438,
+          "r2": 0.8060177953974094,
+          "exceedance_rate": 0.4251968503937008,
+          "recall": 0.7777777777777778,
+          "precision": 0.8571428571428571,
+          "false_positive_rate": 0.0958904109589041
+        },
+        "Climatology": {
+          "n": 127,
+          "mae": 30.03859285462997,
+          "rmse": 46.3002316451498,
+          "r2": 0.3816188150408776,
+          "exceedance_rate": 0.4251968503937008,
+          "recall": 0.7777777777777778,
+          "precision": 0.7636363636363637,
+          "false_positive_rate": 0.1780821917808219
+        },
+        "Ridge": {
+          "n": 127,
+          "mae": 17.20397172436166,
+          "rmse": 24.8772689415334,
+          "r2": 0.821476520880393,
+          "exceedance_rate": 0.4251968503937008,
+          "recall": 0.8703703703703703,
+          "precision": 0.7833333333333333,
+          "false_positive_rate": 0.1780821917808219
+        },
+        "Random Forest": {
+          "n": 127,
+          "mae": 16.992730171783563,
+          "rmse": 25.452372179091306,
+          "r2": 0.8131270378656928,
+          "exceedance_rate": 0.4251968503937008,
+          "recall": 0.8333333333333334,
+          "precision": 0.8490566037735849,
+          "false_positive_rate": 0.1095890410958904
+        }
+      },
+      "weather_test_note": "Open-Meteo stitched historical-forecast weather; near-term archived runs, not a fixed one-day-ahead issue-time forecast",
+      "forecast_dates": [],
+      "forecast": [],
+      "source_audit": {
+        "station": "R K Puram, Delhi - DPCC",
+        "matched_hours": 6167,
+        "overlap_start": "2025-02-19",
+        "overlap_end": "2025-09-01",
+        "expected_units": "micrograms per cubic metre (ug/m3)",
+        "unit_note": "XKDR and OpenAQ both identify particulate concentration in ug/m3. The OpenAQ archive's raw unit text contains replacement characters, so strict byte-for-byte unit comparison is unavailable.",
+        "pollutants": {
+          "pm25": {
+            "matched_hours": 3099,
+            "xkdr_only_hours": 326,
+            "openaq_only_hours": 1098,
+            "within_1_ug_m3": 0.9887060342045821,
+            "median_signed_difference": 0.0,
+            "passed": true
+          },
+          "pm10": {
+            "matched_hours": 3068,
+            "xkdr_only_hours": 327,
+            "openaq_only_hours": 1088,
+            "within_1_ug_m3": 0.9771838331160365,
+            "median_signed_difference": 0.0,
+            "passed": true
+          }
+        },
+        "passed": true
+      }
+    },
+    "CAMS modeled:PM10": {
+      "source": "CAMS modeled",
+      "pollutant": "PM10",
+      "threshold_ug_m3": 100.0,
+      "date_start": "2021-12-02",
+      "date_end": "2026-12-01",
+      "calendar_days": 1826,
+      "valid_days": 1580,
+      "production_training_rows": 1579,
+      "final_train_rows": 1399,
+      "final_test_start": "2026-06-05",
+      "final_scored_days": 180,
+      "development_windows": 12,
+      "development_median_mae": {
+        "Climatology": 39.26044754565471,
+        "Persistence": 26.626944444444447,
+        "Random Forest": 26.555118086705285,
+        "Ridge": 25.194380922808918,
+        "Seven-day mean": 33.32177083333333
+      },
+      "development_results": [
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 20.6834027778,
+          "Recall": 0.8461538462,
+          "Exceedance rate": 0.4333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 33.3086210317,
+          "Recall": 0.8461538462,
+          "Exceedance rate": 0.4333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 39.537901137,
+          "Recall": 0.5,
+          "Exceedance rate": 0.4333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 27.0994941918,
+          "Recall": 0.9230769231,
+          "Exceedance rate": 0.4333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 25.7467258865,
+          "Recall": 0.9230769231,
+          "Exceedance rate": 0.4333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 23.9900694444,
+          "Recall": 0.8837209302,
+          "Exceedance rate": 0.7166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 29.4797321429,
+          "Recall": 0.9534883721,
+          "Exceedance rate": 0.7166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 36.1630602916,
+          "Recall": 1.0,
+          "Exceedance rate": 0.7166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 20.8841030561,
+          "Recall": 1.0,
+          "Exceedance rate": 0.7166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 28.6681852206,
+          "Recall": 1.0,
+          "Exceedance rate": 0.7166666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 30.3974305556,
+          "Recall": 0.9411764706,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 39.2135515873,
+          "Recall": 0.9215686275,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 38.0760707745,
+          "Recall": 1.0,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 23.0508853972,
+          "Recall": 0.9803921569,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 24.0797724086,
+          "Recall": 0.9803921569,
+          "Exceedance rate": 0.85,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 29.6097222222,
+          "Recall": 0.8510638298,
+          "Exceedance rate": 0.7833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 29.4464583333,
+          "Recall": 0.9361702128,
+          "Exceedance rate": 0.7833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 45.6349034877,
+          "Recall": 0.1914893617,
+          "Exceedance rate": 0.7833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 33.712771329,
+          "Recall": 0.6170212766,
+          "Exceedance rate": 0.7833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2023-24",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 30.2841905861,
+          "Recall": 0.6595744681,
+          "Exceedance rate": 0.7833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 17.0191666667,
+          "Recall": 0.625,
+          "Exceedance rate": 0.2666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 23.265515873,
+          "Recall": 0.25,
+          "Exceedance rate": 0.2666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 38.6273886762,
+          "Recall": 0.3125,
+          "Exceedance rate": 0.2666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 17.1881144264,
+          "Recall": 0.8125,
+          "Exceedance rate": 0.2666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 15.3539591071,
+          "Recall": 0.8125,
+          "Exceedance rate": 0.2666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 23.6519444444,
+          "Recall": 0.880952381,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 33.3349206349,
+          "Recall": 0.9047619048,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 43.4579137688,
+          "Recall": 1.0,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 23.5949821101,
+          "Recall": 0.9761904762,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 19.7664208814,
+          "Recall": 0.9761904762,
+          "Exceedance rate": 0.7,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 27.4198611111,
+          "Recall": 0.8421052632,
+          "Exceedance rate": 0.6333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 32.528452381,
+          "Recall": 0.8157894737,
+          "Exceedance rate": 0.6333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 38.9829939543,
+          "Recall": 1.0,
+          "Exceedance rate": 0.6333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 26.4923272367,
+          "Recall": 1.0,
+          "Exceedance rate": 0.6333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 27.3635102869,
+          "Recall": 0.9473684211,
+          "Exceedance rate": 0.6333333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 105.7541666667,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 128.3188988095,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 238.3453366527,
+          "Recall": 0.7166666667,
+          "Exceedance rate": 1.0,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 105.8456298614,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 60
+        },
+        {
+          "Year": "2024-25",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 139.5933739446,
+          "Recall": 1.0,
+          "Exceedance rate": 1.0,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Persistence",
+          "MAE": 31.6028472222,
+          "Recall": 0.7619047619,
+          "Exceedance rate": 0.35,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Seven-day mean",
+          "MAE": 57.4276884921,
+          "Recall": 0.619047619,
+          "Exceedance rate": 0.35,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Climatology",
+          "MAE": 51.1188272925,
+          "Recall": 0.4761904762,
+          "Exceedance rate": 0.35,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Ridge",
+          "MAE": 31.6131236654,
+          "Recall": 0.7619047619,
+          "Exceedance rate": 0.35,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Monsoon transition",
+          "Method": "Random Forest",
+          "MAE": 28.957457036,
+          "Recall": 0.7619047619,
+          "Exceedance rate": 0.35,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Persistence",
+          "MAE": 25.8340277778,
+          "Recall": 0.8780487805,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Seven-day mean",
+          "MAE": 34.548531746,
+          "Recall": 0.9268292683,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Climatology",
+          "MAE": 33.9777932078,
+          "Recall": 1.0,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Ridge",
+          "MAE": 23.8964346089,
+          "Recall": 0.9756097561,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Post-monsoon",
+          "Method": "Random Forest",
+          "MAE": 25.0537629761,
+          "Recall": 0.9756097561,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Persistence",
+          "MAE": 24.6047916667,
+          "Recall": 0.8536585366,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Seven-day mean",
+          "MAE": 30.3929861111,
+          "Recall": 0.9024390244,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Climatology",
+          "MAE": 33.2625529228,
+          "Recall": 1.0,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Ridge",
+          "MAE": 21.546934919,
+          "Recall": 0.9512195122,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Winter",
+          "Method": "Random Forest",
+          "MAE": 18.1617830777,
+          "Recall": 0.9512195122,
+          "Exceedance rate": 0.6833333333,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Persistence",
+          "MAE": 127.6572916667,
+          "Recall": 0.9655172414,
+          "Exceedance rate": 0.9666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Seven-day mean",
+          "MAE": 130.8779563492,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Climatology",
+          "MAE": 170.659321695,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Ridge",
+          "MAE": 119.4946380357,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9666666667,
+          "Scored days": 60
+        },
+        {
+          "Year": "2025-26",
+          "Season": "Spring",
+          "Method": "Random Forest",
+          "MAE": 115.0726726554,
+          "Recall": 1.0,
+          "Exceedance rate": 0.9666666667,
+          "Scored days": 60
+        }
+      ],
+      "selected_method": "Persistence",
+      "final_test_metrics": {
+        "Persistence": {
+          "n": 180,
+          "mae": 63.616342592592595,
+          "rmse": 104.15173848865095,
+          "r2": 0.6297838198641146,
+          "exceedance_rate": 0.6222222222222222,
+          "recall": 0.8660714285714286,
+          "precision": 0.8660714285714286,
+          "false_positive_rate": 0.22058823529411764
+        },
+        "Seven-day mean": {
+          "n": 180,
+          "mae": 100.62413690476191,
+          "rmse": 146.46199699425517,
+          "r2": 0.2678968909180288,
+          "exceedance_rate": 0.6222222222222222,
+          "recall": 0.8839285714285714,
+          "precision": 0.7279411764705882,
+          "false_positive_rate": 0.5441176470588235
+        },
+        "Climatology": {
+          "n": 180,
+          "mae": 110.61895772727243,
+          "rmse": 178.62737885672573,
+          "r2": -0.08897622825167573,
+          "exceedance_rate": 0.6222222222222222,
+          "recall": 0.7589285714285714,
+          "precision": 0.6967213114754098,
+          "false_positive_rate": 0.5441176470588235
+        },
+        "Ridge": {
+          "n": 180,
+          "mae": 62.22716961992783,
+          "rmse": 99.77448814452751,
+          "r2": 0.6602485136535653,
+          "exceedance_rate": 0.6222222222222222,
+          "recall": 0.9285714285714286,
+          "precision": 0.8253968253968254,
+          "false_positive_rate": 0.3235294117647059
+        },
+        "Random Forest": {
+          "n": 180,
+          "mae": 63.03995609759409,
+          "rmse": 106.78855973921786,
+          "r2": 0.6108009183672722,
+          "exceedance_rate": 0.6222222222222222,
+          "recall": 0.9017857142857143,
+          "precision": 0.8559322033898306,
+          "false_positive_rate": 0.25
+        }
+      },
+      "weather_test_note": "Open-Meteo stitched historical-forecast weather; near-term archived runs, not a fixed one-day-ahead issue-time forecast",
+      "forecast_dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "forecast": [
+        {
+          "date": "2026-12-03",
+          "effective_lead": 2,
+          "prediction_ug_m3": 173.1833333333333,
+          "lower_80_ug_m3": 80.64291666666665,
+          "upper_80_ug_m3": 365.84458333333316,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-04",
+          "effective_lead": 3,
+          "prediction_ug_m3": 173.1833333333333,
+          "lower_80_ug_m3": 0.0,
+          "upper_80_ug_m3": 419.91791666666654,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-05",
+          "effective_lead": 4,
+          "prediction_ug_m3": 173.1833333333333,
+          "lower_80_ug_m3": 0.0,
+          "upper_80_ug_m3": 429.5858333333333,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-06",
+          "effective_lead": 5,
+          "prediction_ug_m3": 173.1833333333333,
+          "lower_80_ug_m3": 0.0,
+          "upper_80_ug_m3": 429.5858333333333,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-07",
+          "effective_lead": 6,
+          "prediction_ug_m3": 173.1833333333333,
+          "lower_80_ug_m3": 0.0,
+          "upper_80_ug_m3": 429.5858333333333,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-08",
+          "effective_lead": 7,
+          "prediction_ug_m3": 173.1833333333333,
+          "lower_80_ug_m3": 0.0,
+          "upper_80_ug_m3": 429.5858333333333,
+          "exceeds_threshold": true
+        },
+        {
+          "date": "2026-12-09",
+          "effective_lead": 8,
+          "prediction_ug_m3": 173.1833333333333,
+          "lower_80_ug_m3": 0.0,
+          "upper_80_ug_m3": 429.5858333333333,
+          "exceeds_threshold": true
+        }
+      ],
+      "source_audit": null
+    }
+  },
+  "generated_at_utc": "2026-12-02T11:20:02.888561+00:00"
+}
